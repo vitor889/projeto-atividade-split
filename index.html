@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Quebrar e processar string com split</title>
+</head>
+
+<body>
+
+
+    <div class="tab">
+        <h1>ESCREVA PALAVRAS <span>SEPARANDO-AS POR VÍRGULA</span></h1>
+        <div class="space">
+            <input type="text" id="frutas" placeholder="Ex: Uva, Banana, Laranja">
+            <button onclick="Mostrar()" class="btn">Mostrar</button>
+            <div id="Resultado" class="lista"></div>
+        </div>
+    </div>
+
+
+
+    <script>
+
+        function Mostrar() {
+            let nomes
+            nomes = document.getElementById('frutas').value;
+            let lista = nomes.split(',');
+            let resultado = "";
+            document.getElementById('Resultado').innerHTML = "";
+            for (let i = 0; i < lista.length; i++) {
+                document.getElementById('Resultado').innerHTML += lista[i]
+                    + "<br>";
+            }
+        }
+    </script>
+
+</body>
+
+</html>
